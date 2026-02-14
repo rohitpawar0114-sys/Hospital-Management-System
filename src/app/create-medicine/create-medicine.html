@@ -1,0 +1,89 @@
+<nav style="margin:auto" class="navbar navbar-expand-lg bg-dark">
+        
+    <a style="color: white;" class="navbar-brand" href="#">DNYANOBA HOSPITALS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        
+     
+        <li class="nav-item">
+            <a style="color: white;"class="nav-link active" aria-current="page" href="javascript:void(0);" routerLink="/view-medicine">Back</a>
+          </li>
+
+        
+        
+      </ul>
+
+      <div class="mx-2">
+        
+        <button style="margin: 5px;"class="btn btn-danger" data-toggle="modal" data-target="#loginModal"><a style="color:white;" href="javascript:void(0);" routerLink="/home">Logout</a></button>
+        
+    </div>
+      
+    </div>
+    
+  
+  </nav>
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <div class="card shadow-lg border-0">
+        <div class="card-header bg-dark text-white text-center">
+          <h5 class="mb-0">Add Medicine</h5>
+        </div>
+
+        <div class="card-body">
+
+          <form (ngSubmit)="onSubmit()">
+
+           
+
+            <!-- Drug Name -->
+            <div class="mb-3">
+              <label class="form-label">Drug Name</label>
+              <input
+                type="text"
+                name="drugName"
+                id="drugName"
+                class="form-control"
+                placeholder="Enter drug name"
+                [(ngModel)]="medicine.drugName"
+                >
+            
+            </div>
+
+            <!-- Stock -->
+            <div class="mb-3">
+              <label class="form-label">Stock</label>
+              <input
+                type="number"
+                name="stock"
+                id="stock"
+                class="form-control"
+                placeholder="Enter stock quantity"
+                [(ngModel)]="medicine.stock"
+                >
+            </div>
+
+            <!-- Buttons -->
+            <div class="d-grid gap-2">
+              <button class="btn btn-success" type="submit">
+                Save Medicine
+              </button>
+              <button type="reset" class="btn btn-outline-secondary">
+                Clear
+              </button>
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+

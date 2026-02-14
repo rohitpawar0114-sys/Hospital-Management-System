@@ -1,0 +1,75 @@
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" routerLink="/docdash">
+      DNYANOBA HOSPITALS
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        
+         <li class="nav-item">
+          <a class="nav-link" routerLink="/create_medicine">
+            Add Medicine
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/docdash">
+            Back
+          </a>
+        </li>
+
+       
+      </ul>
+
+      <button class="btn btn-danger" routerLink="/home">
+        Logout
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+ <div class="container">
+  <hr>
+    <h2 style="text-align: center;margin-top: 20PX;">Medicine List</h2>
+  <hr>
+  
+  <br>
+    <a style="color: rgb(86, 86, 86); font-size: xx-large; text-align: center;"> Welcome Medicine List Page</a>
+<div class="tableFixHead">
+  <br>
+
+<!-- Page Content -->
+<div class="container mt-4">
+
+  <table class="table table-bordered table-striped table-hover text-center align-middle">
+    <thead class="table-dark">
+      <tr>
+        <th>Id</th>
+        <th>Drug Name</th>
+        <th>Stock</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let medicine of medicines">
+        <td>{{ medicine.id }}</td>
+        <td>{{ medicine.drugName }}</td>
+        <td>{{ medicine.stock }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
